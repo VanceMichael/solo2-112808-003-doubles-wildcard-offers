@@ -1,0 +1,32 @@
+[
+  {
+    "id": "A1",
+    "offer_ref": "K66",
+    "draw": "QS1",
+    "left": "K1",
+    "right": "K6",
+    "person": "K1",
+    "answer": "accept",
+    "entered_at": "2026-12-03T08:07:00Z"
+  },
+  {
+    "id": "A2",
+    "offer_ref": "K66",
+    "draw": "QS1",
+    "left": "K1",
+    "right": "K6",
+    "person": "K6",
+    "answer": "accept",
+    "entered_at": "2026-12-03T08:08:00Z"
+  },
+  {
+    "id": "A3",
+    "offer_ref": "K66",
+    "draw": "QS1",
+    "left": "K1",
+    "right": "K6",
+    "person": "K6",
+    "answer": "withdraw",
+    "entered_at": "2026-12-03T08:16:00Z"
+  }
+]

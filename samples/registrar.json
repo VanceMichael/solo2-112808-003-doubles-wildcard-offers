@@ -1,0 +1,18 @@
+[
+  {
+    "id": "G1",
+    "entry_code": "MAIN57",
+    "player": "K2",
+    "channel": "direct",
+    "state": "listed",
+    "declared_at": "2026-12-03T08:05:00Z"
+  },
+  {
+    "id": "G2",
+    "entry_code": "MAIN63",
+    "player": "K1",
+    "channel": "wildcard",
+    "state": "received",
+    "declared_at": "2026-12-03T08:12:00Z"
+  }
+]

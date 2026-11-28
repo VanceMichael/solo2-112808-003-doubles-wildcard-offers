@@ -1,0 +1,18 @@
+[
+  {
+    "id": "QS1",
+    "category": "women",
+    "card_count": 1,
+    "alternate_depth": 2,
+    "replacement": true,
+    "roster_cutoff": "2026-12-06T12:00:00Z"
+  },
+  {
+    "id": "QS2",
+    "category": "women",
+    "card_count": 1,
+    "alternate_depth": 2,
+    "replacement": false,
+    "roster_cutoff": "2026-12-06T12:00:00Z"
+  }
+]

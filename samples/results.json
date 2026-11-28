@@ -1,0 +1,50 @@
+[
+  {
+    "id": "R1",
+    "draw": "QS1",
+    "revision": 1,
+    "rank": 1,
+    "left": "K1",
+    "right": "K2"
+  },
+  {
+    "id": "R2",
+    "draw": "QS1",
+    "revision": 1,
+    "rank": 2,
+    "left": "K3",
+    "right": "K4"
+  },
+  {
+    "id": "R3",
+    "draw": "QS1",
+    "revision": 1,
+    "rank": 3,
+    "left": "K7",
+    "right": "K8"
+  },
+  {
+    "id": "R4",
+    "draw": "QS2",
+    "revision": 1,
+    "rank": 1,
+    "left": "K2",
+    "right": "K5"
+  },
+  {
+    "id": "R5",
+    "draw": "QS2",
+    "revision": 1,
+    "rank": 2,
+    "left": "K6",
+    "right": "K7"
+  },
+  {
+    "id": "R6",
+    "draw": "QS2",
+    "revision": 1,
+    "rank": 3,
+    "left": "K3",
+    "right": "K8"
+  }
+]

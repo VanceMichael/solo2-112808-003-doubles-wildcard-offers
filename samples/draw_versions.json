@@ -1,0 +1,16 @@
+[
+  {
+    "id": "P1",
+    "draw": "QS1",
+    "revision": 1,
+    "official_at": "2026-12-02T14:00:00Z",
+    "registration_seq": 431
+  },
+  {
+    "id": "P2",
+    "draw": "QS2",
+    "revision": 1,
+    "official_at": "2026-12-02T14:00:00Z",
+    "registration_seq": 445
+  }
+]
